@@ -32,3 +32,11 @@ jobs:
 
       - name: Run automated tests
         run: npm test
+        
+      - name: Deploy to Azure Web App
+        if: github.event_name == 'push'
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: student-task-manager-01
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE }}
+          package: .
