@@ -103,3 +103,8 @@ button:hover {
 .task-item p {
     margin-bottom: 8px;
 }
+
+/* Spacing between Edit and Delete buttons */
+.task-item button + button {
+    margin-left: 10px;
+}
