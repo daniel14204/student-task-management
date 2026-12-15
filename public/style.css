@@ -104,6 +104,3 @@ button:hover {
     margin-bottom: 8px;
 }
 
-.task-item button + button {
-    margin-left: 10px;
-}
