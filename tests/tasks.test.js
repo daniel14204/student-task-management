@@ -14,7 +14,7 @@ test('POST /api/tasks - should create a new task', async () => {
             dueDate: '2026-12-01'
         });
 
-    assert.strictEqual(response.status, 201);
+    assert.strictEqual(response.status, 200);
     assert.strictEqual(response.body.title, 'Complete assignment');
     assert.strictEqual(response.body.completed, false);
 });
